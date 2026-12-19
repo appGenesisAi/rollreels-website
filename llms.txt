@@ -1,0 +1,19 @@
+# Roll Reels
+
+> Roll Reels is an iPhone app for Brazilian jiu-jitsu (BJJ). You film your training or competition rolls, Google's Gemini AI finds your takedowns, sweeps, guard passes and submissions and names each technique, and the app cuts them into a vertical 1080x1920 highlight reel to share on Instagram and TikTok.
+
+- Platform: iPhone, iOS 17 or later. App Store: https://apps.apple.com/app/id6828817772
+- Works with gi and no-gi footage. You tell the app which person is you.
+- Names techniques such as double leg, single leg, scissor sweep, knee-cut pass, back take, armbar, triangle, kimura, guillotine and rear naked choke.
+- Stats keep an all-time count of the moves you have landed.
+- Privacy: a small, silent copy of the video, plus short clips of each move, goes to Google's Gemini AI to find and name the moments, and isn't kept. The full-quality video stays on the phone, and the reel is cut there. The app asks before the first upload.
+- Free plan: 2 reels a month, up to 30 seconds, with a small watermark.
+- Roll Reels Pro: unlimited reels up to 60 seconds with no watermark; $9.99 a month or $59.99 a year (yearly starts with 3 days free for new subscribers). Prices may vary by country.
+- Roll Reels makes shareable highlight reels; it does not give coaching or technique feedback.
+- Support: rollreelsapp@gmail.com
+
+## Pages
+
+- [Home and help](https://rollreels.com/): what the app does, pricing and frequently asked questions
+- [Privacy Policy](https://rollreels.com/privacy.html)
+- [Terms of Use](https://rollreels.com/terms.html)
