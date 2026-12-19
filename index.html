@@ -100,6 +100,7 @@ details p{margin-top:10px;color:#c7c7cc;max-width:760px}
 footer{border-top:1px solid #1c1c1e;padding-block:28px 40px;font-size:14px;color:#8e8e93}
 footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
 footer a{color:#8e8e93;margin-right:20px}
+footer .linkish{background:none;border:0;padding:0;font:inherit;color:#8e8e93;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
 @keyframes scrub{0%{left:4%}100%{left:96%}}
 @keyframes mk{0%{transform:scaleY(0);opacity:0}100%{transform:scaleY(1);opacity:1}}
 @keyframes lab{0%,2%{opacity:0;transform:translateY(8px)}6%,30%{opacity:1;transform:none}34%,100%{opacity:0;transform:translateY(-8px)}}
@@ -239,9 +240,10 @@ footer a{color:#8e8e93;margin-right:20px}
 
 <footer>
 <div class="w">
-<span>© 2026 Cristian Marin</span>
-<div><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="mailto:rollreelsapp@gmail.com">rollreelsapp@gmail.com</a></div>
+<span>© 2026 Cristian Marin · London, United Kingdom</span>
+<div><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="mailto:rollreelsapp@gmail.com">rollreelsapp@gmail.com</a><button type="button" class="linkish" data-cookie-settings hidden>Cookie settings</button></div>
 </div>
 </footer>
+<script src="consent.js" defer></script>
 </body>
 </html>

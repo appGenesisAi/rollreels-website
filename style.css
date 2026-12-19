@@ -16,3 +16,5 @@ a:hover{text-decoration:underline}
 ul{padding-left:20px}
 footer{margin-top:56px;border-top:1px solid var(--line);padding-top:20px;color:var(--muted);font-size:14px}
 footer a{margin-right:16px}
+footer .linkish{background:none;border:0;padding:0;font:inherit;color:var(--muted);cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+footer div{margin-bottom:6px}
