@@ -1,7 +1,7 @@
 /* Google Analytics only after the visitor says yes. Nothing loads or is stored by Google before that.
-   Same as claritymindapp.com, with Roll Reels' own Analytics id. While ID is empty, nothing shows. */
+   Same as claritymindapp.com, with Roll Reels' own Analytics id. Firebase web app "Roll Reels website" in project roll-reels. */
 (function () {
-  var ID = '', KEY = 'rr-consent', loaded = false, bar = null;
+  var ID = 'G-X7GNDNVLP0', KEY = 'rr-consent', loaded = false, bar = null;
   if (!ID) return;
   document.querySelectorAll('[data-cookie-settings]').forEach(function (b) { b.hidden = false; });
   var css = document.createElement('style');
